@@ -254,7 +254,7 @@ class _PriceAdminScreenState extends State<PriceAdminScreen> {
                                   result = await ApiService.instance
                                       .submitCropPrice(
                                         cropId: cropId,
-                                        pricePerQuintal: parsed!,
+                                        pricePerQuintal: parsed,
                                       );
                                 }
                                 if (!ctx.mounted) return;
